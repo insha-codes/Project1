@@ -1,2 +1,2 @@
 # first project
-created by xyz
+created by xyz.
